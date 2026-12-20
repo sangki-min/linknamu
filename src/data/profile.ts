@@ -18,10 +18,8 @@ export const profile: Profile = {
   bio: "클로드 배우기 중",
   image: "/profile.svg",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com" },
-    { id: "blog", title: "블로그", url: "https://velog.io" },
-    { id: "instagram", title: "Instagram", url: "https://instagram.com" },
-    { id: "youtube", title: "YouTube", url: "https://youtube.com" },
+    { id: "github", title: "🌏 깃허브", url: "https://github.com/sangki-min" },
+    { id: "blog", title: "🏡 블로그", url: "https://blog.naver.com/turtlemin_" },
   ],
 };
 
